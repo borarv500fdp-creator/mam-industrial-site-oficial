@@ -141,9 +141,26 @@ export default function Home() {
           </div>
           <div className="hero-scroll"><span>SCROLL TO EXPLORE</span><ArrowDown size={16}/></div>
           <div className="hero-index">01 — 04</div>
+          <motion.aside className="hero-console" initial={{ opacity: 0, x: 28 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 2.05, duration: 1, ease}} aria-label="Painel de engenharia">
+            <div className="console-head"><span><i className="live-dot"/> M.A.M / FIELD SYSTEM</span><span>SYS. 001</span></div>
+            <div className="console-visual"><div className="console-ring ring-one"/><div className="console-ring ring-two"/><div className="console-crosshair">＋</div><div className="console-core"><Factory size={27}/></div><span className="coord coord-a">27°35′S</span><span className="coord coord-b">48°33′W</span></div>
+            <div className="console-data"><div><span>DISCIPLINA</span><strong>ENGENHARIA</strong></div><div><span>ABORDAGEM</span><strong>PRECISÃO TÉCNICA</strong></div></div>
+            <div className="console-foot"><span>INDUSTRIAL PERFORMANCE</span><span>● READY</span></div>
+          </motion.aside>
         </section>
 
         <section className="marquee" aria-label="Especialidades"><div className="marquee-track">{Array.from({ length: 4 }).map((_, i) => <span key={i}>MONTAGEM INDUSTRIAL <b>•</b> CALDEIRARIA <b>•</b> TUBULAÇÃO <b>•</b> MANUTENÇÃO <b>•</b>&nbsp;</span>)}</div></section>
+
+        <section className="system-section" aria-label="Método de trabalho">
+          <div className="system-top"><span className="eyebrow">[ M.A.M / ENGINEERING METHOD ]</span><span>DO PLANEJAMENTO À ENTREGA <b>—</b> UM FLUXO INTEGRADO</span></div>
+          <div className="system-grid">
+            <div className="system-lead"><span className="system-index">01 / 03</span><h2>PRECISÃO<br/><em>EM CADA</em><br/>ETAPA.</h2><p>Uma abordagem técnica que conecta pessoas, processos e execução para entregar soluções industriais consistentes.</p></div>
+            <div className="system-step"><span>PHASE / 01</span><div className="step-symbol"><Activity size={24}/><i/></div><h3>Diagnóstico</h3><p>Entendimento do cenário, escopo e requisitos operacionais.</p><b>01 — ANALISAR</b></div>
+            <div className="system-step"><span>PHASE / 02</span><div className="step-symbol"><Wrench size={24}/><i/></div><h3>Engenharia & execução</h3><p>Planejamento de recursos e realização conforme critérios técnicos.</p><b>02 — EXECUTAR</b></div>
+            <div className="system-step"><span>PHASE / 03</span><div className="step-symbol"><ShieldCheck size={24}/><i/></div><h3>Controle & entrega</h3><p>Verificações, alinhamento com o cliente e conclusão documentada.</p><b>03 — ENTREGAR</b></div>
+          </div>
+          <div className="system-bottom"><span>ENGINEERED FOR INDUSTRY</span><span>METHOD / QUALITY / SAFETY <i>✳</i></span></div>
+        </section>
 
         <section className="section services-section" id="servicos">
           <div className="section-heading"><div><span className="eyebrow">[ 01 — NOSSAS CAPACIDADES ]</span><h2>FORÇA QUE<br/><em>MOVE</em> A INDÚSTRIA.</h2></div><p className="section-intro">Soluções integradas para ambientes que exigem desempenho, segurança e precisão em cada etapa.</p></div>
@@ -155,6 +172,20 @@ export default function Home() {
               <div className="card-content"><h3>{s.title}</h3><p>{s.desc}</p></div><MoveUpRight className="card-arrow" size={23}/>
             </motion.article>)}
           </div>
+        </section>
+
+        <section className="field-section" aria-label="Engenharia em campo">
+          <div className="field-top"><span className="eyebrow">[ M.A.M / FIELD INTELLIGENCE ]</span><span>EXECUÇÃO EM AMBIENTES DE ALTA EXIGÊNCIA <b>— 001</b></span></div>
+          <div className="field-stage" data-cursor="EXPLORAR">
+            <div className="field-photo" />
+            <div className="field-shade" />
+            <div className="field-coordinate">LAT. 27°35′ S<br/>LONG. 48°33′ W</div>
+            <div className="field-center"><span>ENGINEERED TO PERFORM</span><strong>O EXTRAORDINÁRIO<br/><i>É FEITO DE PRECISÃO.</i></strong><p>Da preparação à entrega, cada detalhe importa.</p></div>
+            <div className="field-side-label">INDUSTRIAL / ENGINEERING / PERFORMANCE</div>
+            <div className="field-bottom"><span>FIELD OPERATIONS — M.A.M</span><span><i className="live-dot"/> VISUAL SYSTEM / ACTIVE</span></div>
+            <div className="field-cross cross-a">＋</div><div className="field-cross cross-b">＋</div>
+          </div>
+          <div className="field-caption"><span>01 — PRESENÇA TÉCNICA</span><p>Projetos industriais exigem mais do que força de execução. Exigem leitura de cenário, coordenação e controle em cada etapa.</p><span>SCROLL / CONTINUE ↓</span></div>
         </section>
 
         <section className="metrics-section">
@@ -207,8 +238,4 @@ export default function Home() {
           <div className="footer-col"><span>LOCALIZAÇÃO</span><p>Brasil<br/>Atendimento sob consulta</p></div>
         </div>
         <div className="footer-bottom"><span>© {year} M.A.M INDUSTRIAL. TODOS OS DIREITOS RESERVADOS.</span><span>DESIGN & ENGINEERING / DIGITAL EXPERIENCE</span><a href="#top">VOLTAR AO TOPO ↑</a></div>
-        <div className="footer-wordmark" aria-hidden="true">M.A.M</div>
-      </footer>
-    </div>
-  </>;
-}
+        <div className="footer
